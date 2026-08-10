@@ -1,21 +1,14 @@
-# Release checklist validation
+# task-release-checklist-demo
 
-This repository is a demo for a release-readiness review.
+This repository is a lightweight demo used for a short software workflow recording.
 
-## Task
-Walk through the release checklist, confirm the key checks, and determine whether the release is safe to ship.
+## Purpose
+This project exists to simulate a realistic engineering task in a simple, no-PII environment.
 
-## What to look for
-- version bump correctness
-- tests and CI status
-- config drift or missing docs
-- deployment readiness and rollback plan
+## Contents
+- A minimal code example or scenario
+- A small task objective
+- A guided workflow for a screen recording or review session
 
-## Suggested workflow
-1. Review the current version and change set.
-2. Confirm the validating checks list.
-3. Identify any missing release gate.
-4. Mark the release as ready, risky, or blocked.
-
-## Deliverable
-A short release note summarizing the final verdict and any blockers.
+## Notes
+The repo is intentionally small and focused so it can be used for short, practical walkthroughs without extra setup.
